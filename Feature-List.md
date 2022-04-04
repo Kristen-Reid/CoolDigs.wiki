@@ -1,4 +1,4 @@
-CoolDigs, a clone of HipCamp, is an app that allows you to book stays at different camp sites across the country.
+CoolDigs, a clone of HipCamp, is an app that allows you to book reservations to stay and camp at various camp sites across the country. From traditional camping to glamping. There is something for everyone.
 
 ## 1. Create new account, log in, log out, and login as a demo/guest user.
 * Users are able to sign up, log in, and log out.
