@@ -27,9 +27,3 @@ CoolDigs, a clone of HipCamp, is an app that allows you to book reservations to 
 * Link to website(hosted on Heroku)
 * Link to Wiki docs
 * Discussion of challenges faced and favorite moments or features created
-
-## 6. Bookings (coming soon)
-* Authorized users can edit their scheduled booking.
-* Authorized users can book a reservation to stay at a spot.
-* Authorized users can delete/cancel their scheduled booking.
-* Authorized users can choose the start date and end date for their booking.
